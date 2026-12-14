@@ -1,87 +1,121 @@
-<h1>Eungjae Kim</h1>
+# Eungjae Kim
 
-<p><strong>Soongsil University · AI Software</strong><br>
-AI · Systems · Security를 탐색하는 대학생 개발자입니다.</p>
+## About Me
 
-C와 Python을 기반으로 직접 구현하고 실험하며 소프트웨어의 동작 원리를 배웁니다. 성공한 결과뿐 아니라 실패와 원인 분석도 중요하게 생각합니다.
+숭실대학교에서 AI 소프트웨어를 전공하는 **김응재**입니다.<br>
+AI가 어떤 단서로 판단을 내리고, 그 과정에서 어떤 연산을 줄일 수 있는지 궁금합니다.
 
-## Awards & Achievements
+논문을 읽을 때는 수식의 각 항이 왜 필요한지 제 말로 설명해 봅니다.<br>
+실험 결과가 예상과 다르면 조건을 하나씩 바꿔 가며 그 이유를 찾는 걸 좋아합니다.
 
-| Date | Award | Project |
-| --- | --- | --- |
-| 2026.10.9 | DevDay Exchange Community Hackathon: Seoul — Track 2 (AI for Human Life), **1st Place (팀 수상)** | [VIDEX](https://github.com/HighKcal/videx) |
-
-## Featured Projects
+## Awards & Honors
 
 <table>
-  <tr>
-    <td>
-      <sub>강화학습 · 연구와 실험 기록</sub>
-      <h3><a href="https://github.com/HighKcal/Learning-Without-Game-Heuristics">Learning Without Game Heuristics</a></h3>
-      <p>DDQN 목표 배치·게임 전략 학습 연구입니다. Geometric Validity·Oracle BFS 비교, 실행 불가능한 배치 반복·학습 한계를 기록합니다.</p>
-      <p><sub>미해결 연구입니다. Oracle의 실행 가능성은 외부 BFS mask의 효과로, 에이전트가 학습했다는 증거는 아닙니다.</sub></p>
-      <p><strong>테멍 시연 · 게임 seed 100000</strong><br>
-        <sub>01 — Geometric Baseline 100K / Research (Geometric top1)<br>
-        02 — Penalty −0.20 500K / Research (Geometric top1)<br>
-        03 — Oracle 2M / Physical Mask + witness</sub>
-      </p>
-      <p>
-        <a href="./assets/temeong/profile/01_baseline_100k-board.gif"><img src="./assets/temeong/profile/01_baseline_100k-board.gif" width="210" alt="01 — Geometric Baseline 100K, Research Geometric top1, 게임 seed 100000" /></a>
-        <a href="./assets/temeong/profile/02_penalty_500k-board.gif"><img src="./assets/temeong/profile/02_penalty_500k-board.gif" width="210" alt="02 — Penalty −0.20 500K, Research Geometric top1, 게임 seed 100000" /></a>
-        <a href="./assets/temeong/profile/03_oracle_2m-board.gif"><img src="./assets/temeong/profile/03_oracle_2m-board.gif" width="210" alt="03 — Oracle 2M, Physical Mask + witness, 게임 seed 100000" /></a>
-      </p>
-      <p><sub>순서대로 표시한 동일 게임 시드의 개별 실행 사례입니다. 일반적인 성능 우열을 입증하는 비교는 아닙니다.</sub></p>
-      <p><code>Python</code> <code>PyTorch</code> <code>DDQN</code><br>
-        <a href="https://github.com/HighKcal/Learning-Without-Game-Heuristics">Code &amp; Research</a> ·
-        <a href="https://github.com/HighKcal/Learning-Without-Game-Heuristics/releases/tag/research-v1.0.1">research-v1.0.1</a> ·
-        <a href="https://github.com/HighKcal/Learning-Without-Game-Heuristics/releases/tag/research-v1.0.0">모델 9개 다운로드</a>
-      </p>
-    </td>
-  </tr>
+  <thead>
+    <tr>
+      <th align="left" width="16%">Date</th>
+      <th align="left" width="680">Award</th>
+      <th align="left" width="15%">Project</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026.10.09</td>
+      <td>
+        DevDay Exchange Community Hackathon: Seoul<br>
+        Track 2 (AI for Human Life) · <strong>팀 1위</strong>
+      </td>
+      <td><a href="https://github.com/HighKcal/videx">VIDEX</a></td>
+    </tr>
+  </tbody>
 </table>
+
+## Research Interests
+
+- **피지컬 AI** · 카메라 영상에서 행동에 필요한 단서를 추려 실시간으로 판단하는 모델
+- **강화학습** · 에이전트가 행동의 가치를 과대평가하는 원인과 이를 줄이는 학습 방법
+- **Transformer 아키텍처** · 어텐션 헤드별 역할과 여러 헤드의 출력을 결합하는 방식
+- **언어 모델 경량화** · 저비트 양자화가 추론 품질과 속도, 메모리 사용량에 미치는 영향
+
+## Projects
 
 <table>
-  <tr>
-    <td>
-      <sub>임베디드 AI · 팀 협업과 해커톤 · 2026.10</sub>
-      <h3><a href="https://github.com/HighKcal/videx">VIDEX</a></h3>
-      <p>시각장애인의 일상생활·보행 지원을 목표로 한 팀 생일파티 (SSCC)의 프로젝트입니다.</p>
-      <p><strong>개인 기여:</strong> OpenCV 장애물 탐지 알고리즘 설계·구현·실험, 스테레오 거리 추정 예비 실험. 최종 시연은 단안 탐지를 사용했습니다.</p>
-      <p><sub>Track 2 — AI for Human Life · 1st Place (팀 수상)<br>
-        수상·개인 기여: 직접 참여 경험에 근거. 공개 코드: USB 영상 수신·표시 뷰어.
-      </sub></p>
-      <p><code>Python</code> <code>OpenCV</code> <code>Embedded AI</code><br>
-        <a href="https://github.com/HighKcal/videx">Team Repository</a> ·
-        <a href="https://github.com/HighKcal/videx/blob/main/proxy/README-viewer.md">공개 뷰어 문서</a>
-      </p>
-    </td>
-  </tr>
+  <thead>
+    <tr>
+      <th align="left" width="16%">기간</th>
+      <th align="left" width="24%">프로젝트</th>
+      <th align="left" width="560">주요 기여 및 성과</th>
+      <th align="left" width="15%">언어·기술</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">2026.11–12</td>
+      <td valign="top">
+        <strong><a href="https://github.com/HighKcal/capture-masking">가림캡처</a></strong><br>
+        <sub>팀 프로젝트</sub>
+      </td>
+      <td valign="top">
+        <strong>스크린샷 속 개인정보를 가리는 앱</strong><br>
+        한국어 OCR과 이름·연락처 탐지 연동<br>
+        <a href="https://github.com/HighKcal/capture-masking/blob/main/docs/collaboration.md">앱 통합</a> 및 <a href="https://github.com/HighKcal/capture-masking/releases/tag/windows-v0.1.2">Windows</a> · <a href="https://github.com/HighKcal/capture-masking/releases/tag/ubuntu-v0.1.2">Ubuntu</a> 배포
+      </td>
+      <td valign="top"><code>Python</code><br>RapidOCR<br>PySide6</td>
+    </tr>
+    <tr>
+      <td valign="top">2026.10–12</td>
+      <td valign="top">
+        <strong><a href="https://github.com/HighKcal/PC-Resource-Monitor">PC Resource Monitor</a></strong><br>
+        <sub>팀 프로젝트</sub>
+      </td>
+      <td valign="top">
+        <strong>앱별 CPU·메모리 과다 사용 알림</strong><br>
+        프로세스별 사용량 기록·비교 기능 통합<br>
+        <a href="https://github.com/HighKcal/PC-Resource-Monitor/pull/7">RAM 표시 기준 통일</a> · <a href="https://github.com/HighKcal/PC-Resource-Monitor/releases/latest">Windows 배포</a>
+      </td>
+      <td valign="top"><code>C</code> <code>C#</code><br>WPF<br>SQLite</td>
+    </tr>
+    <tr>
+      <td valign="top">2026.10</td>
+      <td valign="top">
+        <strong><a href="https://github.com/HighKcal/videx">VIDEX</a></strong><br>
+        <sub>해커톤 프로젝트</sub>
+      </td>
+      <td valign="top">
+        <strong>시각장애인을 위한 보조 앱</strong><br>
+        단일 카메라로 <a href="https://github.com/kimssammwu/videx/pull/8">장애물 후보 감지</a> 구현<br>
+        글자·물체 인식과 <a href="https://github.com/kimssammwu/videx/pull/9">음성 안내 통합</a>
+      </td>
+      <td valign="top"><code>Python</code><br>OpenCV<br>Tkinter</td>
+    </tr>
+    <tr>
+      <td valign="top">2026.10</td>
+      <td valign="top">
+        <strong><a href="https://github.com/HighKcal/Learning-Without-Game-Heuristics">Learning Without<br>Game Heuristics</a></strong><br>
+        <sub>강화학습 연구</sub>
+      </td>
+      <td valign="top">
+        <strong>테트리스 블록 배치 전략 학습 실험</strong><br>
+        실행 불가능한 배치의 반복 선택 분석<br>
+        <a href="https://github.com/HighKcal/Learning-Without-Game-Heuristics/blob/main/docs/experiments.md">실험 기록</a>과 <a href="https://github.com/HighKcal/Learning-Without-Game-Heuristics/releases/tag/research-v1.0.0">모델 체크포인트 9개</a> 공개
+      </td>
+      <td valign="top"><code>Python</code><br>PyTorch<br>DDQN</td>
+    </tr>
+  </tbody>
 </table>
 
-<table>
-  <tr>
-    <td>
-      <sub>인터랙티브 소프트웨어 · 개인 프로젝트</sub>
-      <h3><a href="https://github.com/HighKcal/Live2D_Companion_Engine">Live2D Companion Engine</a></h3>
-      <p>프로필 기반 Windows 데스크톱 캐릭터 엔진입니다. 쓰다듬기·간식·감정 반응을 캐릭터별 설정으로 연결합니다.</p>
-      <p><strong>담당:</strong> 기획, UX·상호작용·시스템 설계, 동작 검증<br>
-        <sub>구현·테스트에 OpenAI Codex 등 AI 도구를 활용했습니다.</sub>
-      </p>
-      <p><img src="./%EB%A8%B8%EB%A6%AC%20%EC%93%B0%EB%8B%B4_github.gif" width="190" alt="Live2D 캐릭터가 머리 위 포인터 움직임에 반응하는 쓰다듬기 시연" /></p>
-      <p><sub>시연 모델: @TianYeLulu. Live2D 모델 에셋은 저장소에 포함하지 않습니다.<br>
-        다른 시연: <a href="./%EA%B0%84%EC%8B%9D%EC%A3%BC%EA%B8%B0_github.gif">간식 주기</a> · <a href="./%ED%99%94%EB%82%A8-%ED%92%80%EB%A6%BC_github.gif">화남 → 풀림</a>
-      </sub></p>
-      <p><code>Python</code> <code>Live2D</code> <code>PySide6</code> <code>OpenGL</code><br>
-        <a href="https://github.com/HighKcal/Live2D_Companion_Engine">Code &amp; Design</a>
-      </p>
-    </td>
-  </tr>
-</table>
+## Activities
 
-## Tech Stack
+**숭실대학교 동아리 SSCC** · 2026.10<br>
+팀 ‘생일파티’로 DevDay Exchange 서울 해커톤에 참가해 [VIDEX](https://github.com/kimssammwu/videx)를 개발했습니다.
 
-`C` · `Python` · `PyTorch` · `OpenCV` · `PySide6` · `OpenGL` · `Live2D` · `Git` · `Linux / WSL`
+## Technical Skills
 
-## Currently Exploring
+- **언어** · Python, C, C#
+- **AI 및 컴퓨터 비전** · PyTorch, Transformers, OpenCV, RapidOCR, ONNX Runtime
+- **애플리케이션** · PySide6, WPF, SQLite, Windows API
+- **개발 환경** · Git, GitHub Actions, Linux, WSL2
 
-AI / LLM · Systems · Security · Reinforcement Learning
+## Contact
+
+[ganglim6969@gmail.com](mailto:ganglim6969@gmail.com) · [GitHub @HighKcal](https://github.com/HighKcal)
