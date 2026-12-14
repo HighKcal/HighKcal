@@ -52,6 +52,20 @@ AI가 어떤 단서로 판단을 내리고, 그 과정에서 어떤 연산을 �
     <tr>
       <td valign="top">2026.11–12</td>
       <td valign="top">
+        <strong><a href="https://github.com/HighKcal/ReSSUcue-Autonomous-Search-Robot">ReSSUcue</a></strong><br>
+        <sub>로보틱스 프로젝트</sub><br>
+        <sub>Arduino · Raspberry Pi</sub>
+      </td>
+      <td valign="top">
+        <strong>갈림길을 기억하는 자율 탐색 로봇</strong><br>
+        초음파·엔코더 기반 <a href="https://github.com/HighKcal/ReSSUcue-Autonomous-Search-Robot/blob/main/docs/navigation.md">DFS 경로 탐색</a><br>
+        <a href="https://github.com/HighKcal/ReSSUcue-Autonomous-Search-Robot/blob/main/models/yolo-final/README.md">목표물 탐지</a> 연동 · <a href="https://github.com/HighKcal/ReSSUcue-Autonomous-Search-Robot/blob/main/docs/validation.md">9개 조건 모의 주행</a>
+      </td>
+      <td valign="top"><code>Python</code><br><code>C++</code><br>YOLO11n</td>
+    </tr>
+    <tr>
+      <td valign="top">2026.11–12</td>
+      <td valign="top">
         <strong><a href="https://github.com/HighKcal/capture-masking">가림캡처</a></strong><br>
         <sub>팀 프로젝트</sub>
       </td>
